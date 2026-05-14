@@ -34,7 +34,7 @@ async function sendPrompt() {
     responseDiv.innerHTML = ""
 
     const response = await fetch(
-        `http://127.0.0.1:8000/ask?prompt=${encodeURIComponent(prompt)}`
+        `https://blush-fondly-unaligned.ngrok-free.dev/ask?prompt=${encodeURIComponent(prompt)}`
     )
 
     const reader = response.body.getReader()
